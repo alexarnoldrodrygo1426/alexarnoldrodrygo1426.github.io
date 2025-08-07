@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Jadwal Sehari-Hari</title>
+	<style>
+		body {
+			font-family: Arial, sans-serif;
+		}
+		table {
+			border-collapse: collapse;
+			width: 100%;
+		}
+		th, td {
+			border: 1px solid #ddd;
+			padding: 10px;
+			text-align: left;
+		}
+		th {
+			background-color: #f0f0f0;
+		}
+	</style>
+</head>
+<body>
+	<h1>Jadwal Sehari-Hari</h1>
+	<table>
+		<tr>
+			<th></th>
+			<th>Waktu</th>
+			<th>Aktivitas</th>
+			<th>Keterangan</th>
+		</tr>
+		<tr>
+			<td><input type="checkbox" id="check1"></td>
+			<td><input type="time" id="waktu1" value="08:00"></td>
+			<td><input type="text" id="aktivitas1" placeholder="Sarapan pagi"></td>
+			<td><input type="text" id="keterangan1" placeholder="Makan sarapan pagi dengan keluarga"></td>
+		</tr>
+		<tr>
+			<td><input type="checkbox" id="check2"></td>
+			<td><input type="time" id="waktu2" value="09:00"></td>
+			<td><input type="text" id="aktivitas2" placeholder="Kerja"></td>
+			<td><input type="text" id="keterangan2" placeholder="Mulai kerja di kantor"></td>
+		</tr>
+		<tr>
+			<td><input type="checkbox" id="check3"></td>
+			<td><input type="time" id="waktu3" value="12:00"></td>
+			<td><input type="text" id="aktivitas3" placeholder="Makan siang"></td>
+			<td><input type="text" id="keterangan3" placeholder="Makan siang dengan rekan kerja"></td>
+		</tr>
+		<!-- Tambahkan baris lain sesuai kebutuhan -->
+	</table>
+	<button onclick="tambahBaris()">Tambah Baris</button>
+	
+	<script>
+		function tambahBaris() {
+			var table = document.getElementsByTagName('table')[0];
+			var row = table.insertRow(-1);
+			var cell1 = row.insertCell(0);
+			var cell2 = row.insertCell(1);
+			var cell3 = row.insertCell(2);
+			var cell4 = row.insertCell(3);
+			cell1.innerHTML = '<input type="checkbox">';
+			cell2.innerHTML = '<input type="time">';
+			cell3.innerHTML = '<input type="text" placeholder="Aktivitas">';
+			cell4.innerHTML = '<input type="text" placeholder="Keterangan">';
+		}
+	</script>
+</body>
+  </html>
+  
